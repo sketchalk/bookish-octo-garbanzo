@@ -1,0 +1,91 @@
+
+# Infinix HOT 60 Pro (XOS) telemetry blocklist - hosts format for bindhosts
+# Compiled 2026-12-23 from public reports on Transsion phones
+# (not captured on a HOT 60 Pro itself).
+#
+# Hosts files have no wildcards: only the exact names listed are blocked.
+#
+# Left out on purpose: paytrigger / ind-paytrigger (.shalltry.com).
+# PayTrigger is Transsion's lock system for installment-plan phones.
+# PAYING THIS PHONE IN INSTALLMENTS? Delete every shalltry.com line.
+#
+# Main sources:
+#   nowsecure.com/blog/2026/07/08/what-the-transsion-telemetry-research-means-for-mobile-security/
+#   github.com/abdou-4/ROM-Level-Spyware-Investigation
+#   github.com/easylist/easylist/issues/13423
+
+# ---- 1. Athena / oneID telemetry ----
+# resolver that hands out the current upload hosts
+0.0.0.0 gslb.shalltry.com
+# event uploads
+0.0.0.0 ire-dsu.shalltry.com
+0.0.0.0 ind-dsu.shalltry.com
+0.0.0.0 dsu-a.shalltry.com
+0.0.0.0 dsu-b.shalltry.com
+# config and keys
+0.0.0.0 ire-dsc.shalltry.com
+# cross-app device ID
+0.0.0.0 ire-oneid.shalltry.com
+0.0.0.0 ind-oneid.shalltry.com
+# logging / reporting (judged by hostname)
+0.0.0.0 public-ind-api-logserver.shalltry.com
+0.0.0.0 aireport.shalltry.com
+
+# ---- 2. Transsion trackers, pop-ups and ads ----
+0.0.0.0 dialog-api.transsion-os.com
+0.0.0.0 ads.transsion.com
+0.0.0.0 asv.transsion.com
+0.0.0.0 public.shtranssion.com
+0.0.0.0 adx-api.shalltry.com
+0.0.0.0 hisavana.com
+0.0.0.0 api.hisavana.com
+0.0.0.0 common.xshareapp.com
+# Chrome homepage redirect that sends a device ID over plain HTTP
+0.0.0.0 page.portals.mobi
+
+# ---- 3. Preinstalled games / store (reported 2022) ----
+0.0.0.0 restart-api.palmplaystore.com
+0.0.0.0 api.ahagamecenter.com
+0.0.0.0 toolmatrix.plus
+0.0.0.0 transacme.com
+0.0.0.0 api.eagllwin.com
+0.0.0.0 gamegamb.com
+0.0.0.0 clog.geniex.com
+0.0.0.0 irl-api.twibida.com
+0.0.0.0 hippoobox.com
+0.0.0.0 minigame.vip
+0.0.0.0 mini6g.com
+
+# ---- 4. Taboola (lock screen content) ----
+0.0.0.0 api.taboola.com
+0.0.0.0 cdn.taboola.com
+0.0.0.0 trc.taboola.com
+
+# ---- 5. General Android app analytics / crash reports ----
+0.0.0.0 app-measurement.com
+0.0.0.0 region1.app-measurement.com
+0.0.0.0 firebaselogging.googleapis.com
+0.0.0.0 firebaselogging-pa.googleapis.com
+0.0.0.0 crashlyticsreports-pa.googleapis.com
+0.0.0.0 firebase-settings.crashlytics.com
+
+# ---- 6. OPTIONAL: purpose unclear, or may break features ----
+# Delete the leading "#" to block. Enable a few at a time and test.
+#0.0.0.0 ds.shalltry.com
+#0.0.0.0 ds2.shalltry.com
+#0.0.0.0 ins.shalltry.com
+#0.0.0.0 ind-ins.shalltry.com
+#0.0.0.0 af.shalltry.com
+#0.0.0.0 ms.shalltry.com
+#0.0.0.0 tms-api.shalltry.com
+#0.0.0.0 os-notice.shalltry.com
+#0.0.0.0 os-code.shalltry.com
+#0.0.0.0 osfeature.shalltry.com
+#0.0.0.0 ind-osfeature.shalltry.com
+#0.0.0.0 oslab.shalltry.com
+#0.0.0.0 ind-oshola.shalltry.com
+#0.0.0.0 app-manage-api.shalltry.com
+#0.0.0.0 cdn.shalltry.com
+#0.0.0.0 font.shalltry.com
+#0.0.0.0 newsaggreg.shalltry.com
+#0.0.0.0 api.transsion.com
